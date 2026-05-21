@@ -1,0 +1,38 @@
+{
+    "report_id": "42380d63-f2df-488c-8ed4-f4b2807d761b",
+    "created_at": "2026-05-21T01:21:12.932469Z",
+    "context": "pre_natal",
+    "patient_pseudonym": "P-CASO-02",
+    "redacted_text": "Estou no terceiro trimestre. Sangramento intenso desde ontem, dor muito forte na barriga. O bebe nao mexe ha algumas horas. Tenho ansiedade gestacional.",
+    "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "available": 0.0
+    },
+    "signals": [
+        {
+            "category": "ansiedade",
+            "severity": "medium",
+            "evidence": [
+                "lgumas horas. tenho ansiedade gestacional."
+            ],
+            "score": 0.55,
+            "source": "heuristic"
+        },
+        {
+            "category": "sintoma_obstetrico_alarmante",
+            "severity": "critical",
+            "evidence": [
+                "terceiro trimestre. sangramento intenso desde ontem, dor mu",
+                "forte na barriga. o bebe nao mexe ha algumas horas. t",
+                "ntenso desde ontem, dor muito forte na barriga. o bebe nao mexe ha",
+                "(severidade elevada por contexto=pre_natal)"
+            ],
+            "score": 0.85,
+            "source": "heuristic"
+        }
+    ],
+    "overall_severity": "critical",
+    "alerts_emitted": 2,
+    "extra": {}
+}

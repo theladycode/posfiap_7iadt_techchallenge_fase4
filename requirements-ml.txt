@@ -1,0 +1,8 @@
+# Dependencias pesadas para inferencia/treino real.
+# ATENCAO: ~2-3 GB de download (torch CPU + ultralytics + transformers).
+# Em GPU, instale a wheel CUDA-correspondente do torch ANTES (ver pytorch.org).
+-r requirements-core.txt
+ultralytics>=8.1.0
+torch>=2.2.0
+transformers>=4.38.0
+sentencepiece>=0.2.0

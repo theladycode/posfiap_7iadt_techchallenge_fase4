@@ -1,0 +1,18 @@
+{
+  "alert_id": "3f9c2a8e-...-exemplo",
+  "timestamp": "2026-05-19T10:05:31Z",
+  "source": "video",
+  "severity": "high",
+  "title": "Anomalia detectada em video (cirurgia_ginecologica)",
+  "message": "Frame 17 (t=8.50s) score=0.73",
+  "patient_pseudonym": "P-001",
+  "report_id": "ff90a812-...-exemplo",
+  "metadata": {
+    "frame_index": 17,
+    "timestamp_sec": 8.5,
+    "anomaly_score": 0.729,
+    "top_detections": [
+      {"class": "bleeding_indicator", "confidence": 0.81}
+    ]
+  }
+}

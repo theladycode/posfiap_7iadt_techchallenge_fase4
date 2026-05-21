@@ -1,0 +1,151 @@
+[
+    {
+        "alert_id": "b7614d5e-5923-4bff-aa21-46cdb95da768",
+        "timestamp": "2026-05-21T01:15:07.747500Z",
+        "source": "text",
+        "severity": "critical",
+        "title": "Sinal de risco em texto: ideacao_suicida",
+        "message": "Contexto=pos_parto | evidencias=1",
+        "patient_pseudonym": "P-001",
+        "report_id": null,
+        "metadata": {
+            "category": "ideacao_suicida",
+            "score": 0.55,
+            "evidence_sample": [
+                "ma. ontem pensei em desistir da vida. meu cpf e 123.456."
+            ],
+            "context": "pos_parto"
+        }
+    },
+    {
+        "alert_id": "e8a358fc-8431-4ccf-9bc8-88991e10971c",
+        "timestamp": "2026-05-21T01:15:07.747526Z",
+        "source": "text",
+        "severity": "critical",
+        "title": "Sinal de risco em texto: depressao",
+        "message": "Contexto=pos_parto | evidencias=4",
+        "patient_pseudonym": "P-001",
+        "report_id": null,
+        "metadata": {
+            "category": "depressao",
+            "score": 0.85,
+            "evidence_sample": [
+                "iste todos os dias, sem vontade de nada. nao consigo levant",
+                "o mes do pos-parto. triste todos os dias, sem vontade de nad"
+            ],
+            "context": "pos_parto"
+        }
+    },
+    {
+        "alert_id": "51b18cb5-9aa9-4d60-8148-16751af6e24d",
+        "timestamp": "2026-05-21T01:20:27.905325Z",
+        "source": "text",
+        "severity": "critical",
+        "title": "Sinal de risco em texto: violencia_domestica",
+        "message": "Contexto=saude_mental | evidencias=3",
+        "patient_pseudonym": "P-CASO-01",
+        "report_id": null,
+        "metadata": {
+            "category": "violencia_domestica",
+            "score": 0.85,
+            "evidence_sample": [
+                "medo do meu marido, ele me bate quando bebe. ontem",
+                "paciente, 32 anos. tenho medo do meu marido, ele me bate quando"
+            ],
+            "context": "saude_mental"
+        }
+    },
+    {
+        "alert_id": "94d3736c-ddc7-4405-9ca4-7b2c399ba386",
+        "timestamp": "2026-05-21T01:21:12.932409Z",
+        "source": "text",
+        "severity": "medium",
+        "title": "Sinal de risco em texto: ansiedade",
+        "message": "Contexto=pre_natal | evidencias=1",
+        "patient_pseudonym": "P-CASO-02",
+        "report_id": null,
+        "metadata": {
+            "category": "ansiedade",
+            "score": 0.55,
+            "evidence_sample": [
+                "lgumas horas. tenho ansiedade gestacional."
+            ],
+            "context": "pre_natal"
+        }
+    },
+    {
+        "alert_id": "c890251d-b1bf-4e80-b720-6b4d8a73ee95",
+        "timestamp": "2026-05-21T01:21:12.932427Z",
+        "source": "text",
+        "severity": "critical",
+        "title": "Sinal de risco em texto: sintoma_obstetrico_alarmante",
+        "message": "Contexto=pre_natal | evidencias=4",
+        "patient_pseudonym": "P-CASO-02",
+        "report_id": null,
+        "metadata": {
+            "category": "sintoma_obstetrico_alarmante",
+            "score": 0.85,
+            "evidence_sample": [
+                "terceiro trimestre. sangramento intenso desde ontem, dor mu",
+                "forte na barriga. o bebe nao mexe ha algumas horas. t"
+            ],
+            "context": "pre_natal"
+        }
+    },
+    {
+        "alert_id": "b7457a2a-f65b-4b41-a8c8-0db4ff618674",
+        "timestamp": "2026-05-21T01:21:23.352794Z",
+        "source": "text",
+        "severity": "critical",
+        "title": "Sinal de risco em texto: ideacao_suicida",
+        "message": "Contexto=pos_parto | evidencias=1",
+        "patient_pseudonym": "P-CASO-03",
+        "report_id": null,
+        "metadata": {
+            "category": "ideacao_suicida",
+            "score": 0.55,
+            "evidence_sample": [
+                "ninguem. pensei em desistir da vida ontem."
+            ],
+            "context": "pos_parto"
+        }
+    },
+    {
+        "alert_id": "2cae9d88-bdba-4d6e-9349-4497aae8beaf",
+        "timestamp": "2026-05-21T01:21:23.352819Z",
+        "source": "text",
+        "severity": "critical",
+        "title": "Sinal de risco em texto: depressao",
+        "message": "Contexto=pos_parto | evidencias=3",
+        "patient_pseudonym": "P-CASO-03",
+        "report_id": null,
+        "metadata": {
+            "category": "depressao",
+            "score": 0.7,
+            "evidence_sample": [
+                "iste todos os dias, sem vontade de nada. nao falo com ningu",
+                "o mes do pos-parto. triste todos os dias, sem vontade de nad"
+            ],
+            "context": "pos_parto"
+        }
+    },
+    {
+        "alert_id": "d0b9920f-0b65-47bf-8f41-bad1a6a0ad9a",
+        "timestamp": "2026-05-21T01:21:23.352826Z",
+        "source": "text",
+        "severity": "high",
+        "title": "Sinal de risco em texto: isolamento_social",
+        "message": "Contexto=pos_parto | evidencias=2",
+        "patient_pseudonym": "P-CASO-03",
+        "report_id": null,
+        "metadata": {
+            "category": "isolamento_social",
+            "score": 0.55,
+            "evidence_sample": [
+                "em vontade de nada. nao falo com ninguem. pensei em desistir",
+                "(severidade elevada por contexto=pos_parto)"
+            ],
+            "context": "pos_parto"
+        }
+    }
+]

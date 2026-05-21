@@ -1,0 +1,38 @@
+{
+  "report_id": "8b3c1d2e-...-exemplo",
+  "created_at": "2026-05-19T10:00:00Z",
+  "context": "pos_parto",
+  "patient_pseudonym": "P-001",
+  "redacted_text": "Estou no quarto mes do pos-parto. Triste todos os dias, sem vontade de nada. Nao consigo levantar da cama. Ontem pensei em desistir da vida. Meu CPF e [REDACTED:CPF].",
+  "sentiment": {
+    "label_raw": "1 star",
+    "score": 0.84,
+    "available": 1.0
+  },
+  "signals": [
+    {
+      "category": "depressao",
+      "severity": "critical",
+      "evidence": [
+        "triste todos os dias",
+        "sem vontade de nada",
+        "nao consigo levantar da cama",
+        "(severidade elevada por contexto=pos_parto)"
+      ],
+      "score": 0.85,
+      "source": "heuristic"
+    },
+    {
+      "category": "ideacao_suicida",
+      "severity": "critical",
+      "evidence": [
+        "desistir da vida"
+      ],
+      "score": 0.55,
+      "source": "heuristic"
+    }
+  ],
+  "overall_severity": "critical",
+  "alerts_emitted": 2,
+  "extra": {}
+}

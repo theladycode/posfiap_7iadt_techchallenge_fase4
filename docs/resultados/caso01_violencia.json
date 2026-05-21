@@ -1,0 +1,28 @@
+{
+    "report_id": "87653a6a-b77e-409f-80e5-338ef178e771",
+    "created_at": "2026-05-21T01:20:27.905352Z",
+    "context": "saude_mental",
+    "patient_pseudonym": "P-CASO-01",
+    "redacted_text": "Sou paciente, 32 anos. Tenho medo do meu marido, ele me bate quando bebe. Ontem teve ameaca de morte. Sangrei depois. Telefone ([REDACTED:TELEFONE].",
+    "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "available": 0.0
+    },
+    "signals": [
+        {
+            "category": "violencia_domestica",
+            "severity": "critical",
+            "evidence": [
+                "medo do meu marido, ele me bate quando bebe. ontem",
+                "paciente, 32 anos. tenho medo do meu marido, ele me bate quando",
+                "do bebe. ontem teve ameaca de morte. sangrei depois. te"
+            ],
+            "score": 0.85,
+            "source": "heuristic"
+        }
+    ],
+    "overall_severity": "critical",
+    "alerts_emitted": 1,
+    "extra": {}
+}

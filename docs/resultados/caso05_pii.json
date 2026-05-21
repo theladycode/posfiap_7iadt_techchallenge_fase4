@@ -1,0 +1,18 @@
+{
+    "report_id": "1919256b-d084-45b6-ab5c-e4336ce1d482",
+    "created_at": "2026-05-21T01:21:52.470048Z",
+    "context": "generico",
+    "patient_pseudonym": "P-CASO-05",
+    "redacted_text": "Paciente Maria, CPF [REDACTED:CPF], RG [REDACTED:RG], nascida em [REDACTED:DATA_NASCIMENTO]. Email [REDACTED:EMAIL]. Telefone ([REDACTED:TELEFONE]. Cartao SUS [REDACTED:CNS]. Sem queixas hoje.",
+    "sentiment": {
+        "label": "neutral",
+        "score": 0.0,
+        "available": 0.0
+    },
+    "signals": [],
+    "overall_severity": "info",
+    "alerts_emitted": 0,
+    "extra": {
+        "note": "Nenhum sinal heuristico detectado. Resultado nao substitui avaliacao clinica."
+    }
+}

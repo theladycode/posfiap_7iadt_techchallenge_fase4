@@ -1,0 +1,115 @@
+# ─── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ─── Ambientes virtuais ─────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Variaveis de ambiente / segredos ───────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# ─── Dados de runtime (logs, relatorios gerados, audit) ─────────────────────
+data/
+!data/.gitkeep
+
+# ─── Datasets (imagens/labels gerados, caches) ──────────────────────────────
+datasets/*/images/
+datasets/*/labels/
+datasets/*/cache/
+datasets/*/*.cache
+
+# ─── Modelos / pesos treinados ──────────────────────────────────────────────
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.bin
+*.safetensors
+
+# ─── Midia bruta (uploads, demos gravadas) ──────────────────────────────────
+uploads/
+tmp/
+temp/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.ogg
+# imagens fora de docs/ tambem
+*.jpg
+*.jpeg
+*.png
+*.gif
+# excecoes: artefatos do relatorio e fixtures de exemplos
+!docs/resultados/*.jpg
+!docs/resultados/*.png
+!examples/*.json
+
+# ─── HTML intermediario do export_pdf ───────────────────────────────────────
+docs/*.html
+
+# ─── Docs pessoais / de producao (nao publicar) ─────────────────────────────
+docs/demo_video_roteiro.md
+docs/RASCUNHO*
+docs/PESSOAL*
+NOTES.md
+TODO.md
+
+# ─── Ferramentas de IA / assistentes (nao publicar) ─────────────────────────
+.claude/
+.cursor/
+.cursorrules
+.cursorignore
+.aider*
+.copilot*
+CLAUDE.md
+GEMINI.md
+*.claude.md
+
+# ─── IDEs / editores ────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Node (caso adicione frontend no futuro) ────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+
+# ─── Docker ─────────────────────────────────────────────────────────────────
+.docker/
+docker-compose.override.yml
+
+# ─── Logs ───────────────────────────────────────────────────────────────────
+*.log
+logs/

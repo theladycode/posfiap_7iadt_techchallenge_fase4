@@ -1,0 +1,46 @@
+services:
+  eva-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # "false" = imagem leve (sem torch/ultralytics, ~500 MB).
+        # "true"  = imagem completa com ML (~5 GB, demora pra buildar).
+        # Os endpoints de texto e alertas funcionam em ambas; o de video
+        # exige a versao completa.
+        INSTALL_ML: "${INSTALL_ML:-false}"
+    image: eva:latest
+    container_name: eva-api
+    ports:
+      # Use EVA_HOST_PORT=8002 docker compose up para mudar; default 8000.
+      - "${EVA_HOST_PORT:-8000}:8000"
+    environment:
+      EVA_AZURE_MODE: mock
+      EVA_YOLO_WEIGHTS: yolov8n.pt
+      EVA_YOLO_CONFIDENCE: "0.35"
+      EVA_MAX_VIDEO_MB: "200"
+    volumes:
+      - eva-data:/app/data
+      # Descomente para usar pesos customizados:
+      # - ./weights:/app/weights:ro
+    restart: unless-stopped
+
+  # Servico opcional para rodar os testes dentro do container.
+  # Uso:  docker compose run --rm eva-tests
+  eva-tests:
+    profiles: ["test"]
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        INSTALL_ML: "${INSTALL_ML:-false}"
+    image: eva:latest
+    command: ["pytest", "-q"]
+    environment:
+      EVA_AZURE_MODE: mock
+      EVA_DATA_DIR: /tmp/eva-data
+      EVA_REPORT_DIR: /tmp/eva-data/reports
+      EVA_AUDIT_LOG: /tmp/eva-data/audit.log
+
+volumes:
+  eva-data:

@@ -1,0 +1,9 @@
+path: C:\Users\laris\Documents\IA\EVA\datasets\synthetic
+train: images/train
+val: images/val
+nc: 4
+names:
+- surgical_instrument
+- anatomical_region
+- bleeding_indicator
+- unexpected_object
